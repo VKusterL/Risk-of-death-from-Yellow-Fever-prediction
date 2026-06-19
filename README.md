@@ -1,6 +1,6 @@
 # Predição de Risco de Óbito por Febre Amarela em Diferentes Estágios do Acompanhamento Clínico usando Aprendizado de Máquina
 
-Este repositório acompanha o artigo *"Predição de Risco de Óbito por Febre Amarela em Diferentes Estágios do Acompanhamento Clínico usando Aprendizado de Máquina"*, aceito para publicação no [Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS) 2026](https://sbcas.sbc.org.br/2026/). Aqui estão reunidos os dados, os notebooks, os modelos finais, os resultados quantitativos e o material suplementar que sustentam o trabalho — em uma forma que esperamos ser útil tanto para quem deseja apenas inspecionar os resultados quanto para quem quer reproduzir todo o pipeline.
+Este repositório acompanha o artigo *"Predição de Risco de Óbito por Febre Amarela em Diferentes Estágios do Acompanhamento Clínico usando Aprendizado de Máquina"*, publicado no [XXVI Simpósio Brasileiro de Computação Aplicada à Saúde (SBCAS) - 2026](https://sbcas.sbc.org.br/2026/). Aqui estão reunidos os dados, os notebooks, os modelos finais, os resultados quantitativos e o material suplementar que sustentam o trabalho — em uma forma que esperamos ser útil tanto para quem deseja apenas inspecionar os resultados quanto para quem quer reproduzir todo o pipeline.
 
 A motivação do estudo é simples de descrever, mas o problema é difícil: apesar de existir uma vacina eficaz e barata, a febre amarela ainda mata. No surto brasileiro de 2016–2018 foram 2.155 casos confirmados e 745 óbitos — uma letalidade de 34,6%. A doença evolui rápido e nem sempre de forma previsível, e isso dificulta identificar precocemente quem está em maior risco. Modelos prognósticos baseados em aprendizado de máquina poderiam ajudar nessa estratificação, mas, no caso da febre amarela, ainda são escassos. É essa lacuna que tentamos endereçar.
 
@@ -215,7 +215,20 @@ Como trabalhos futuros, recomenda-se validação externa multicêntrica, estudos
 ## Citação
 
 ```bibtex
-TODO
+@inproceedings{sbcas,
+ author = {Vinicius Lodi and Cleber Oliveira Júnior and Fabio Cerqueira and Karen Fracalossi and Glauce Costa and Daniel Fernandes},
+ title = { Predição de Risco de Óbito por Febre Amarela em Diferentes Estágios do Acompanhamento Clínico usando Aprendizado de Máquina},
+ booktitle = {Anais do XXVI Simpósio Brasileiro de Computação Aplicada à Saúde},
+ location = {Ouro Preto/MG},
+ year = {2026},
+ keywords = {},
+ issn = {2763-8952},
+ pages = {693--704},
+ publisher = {SBC},
+ address = {Porto Alegre, RS, Brasil},
+ doi = {10.5753/sbcas.2026.21460},
+ url = {https://sol.sbc.org.br/index.php/sbcas/article/view/42801}
+}
 ```
 
 ## Agradecimentos
